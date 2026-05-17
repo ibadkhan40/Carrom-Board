@@ -1,0 +1,6 @@
+{
+  "name": "Carrom King Arena",
+  "description": "A premium real-time multiplayer carrom game with realistic physics, multiple game modes, and competitive online play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
